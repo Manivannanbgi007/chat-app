@@ -21,7 +21,7 @@
     <properties>
         <java.version>25</java.version>
         <springdoc.version>3.0.3</springdoc.version>
-        <mapstruct.version>1.6.3</mapstruct.version>
+        <mapstruct.version>1.7.0</mapstruct.version>
     </properties>
 
     <!-- Phase 9 security review: kafka-clients brings these two at versions with known HIGH CVEs
